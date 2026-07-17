@@ -7,7 +7,7 @@
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
 project = 'JRLBM'
-copyright = '2025, JRLBM'
+copyright = '2026, JRLBM'
 author = 'JRLBM'
 # release = '0.1'
 

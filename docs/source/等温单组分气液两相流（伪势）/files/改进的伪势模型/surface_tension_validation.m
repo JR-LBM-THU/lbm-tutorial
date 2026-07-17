@@ -21,8 +21,8 @@ initial_radii = [18,21,24,27,30];
 maximum_step = 12000;
 check_interval = 200;
 convergence_tolerance = 1.0e-4;
-theory = load(fullfile(script_directory,'data_plot','theory', ...
-    'density_profile.mat'),'x_profile','rho_profile');
+theory = calculate_equilibrium_state( ...
+    reduced_temperature,epsilon_ms);
 
 for surface_index = 1:numel(C_sigma_values)
     C_sigma = C_sigma_values(surface_index);

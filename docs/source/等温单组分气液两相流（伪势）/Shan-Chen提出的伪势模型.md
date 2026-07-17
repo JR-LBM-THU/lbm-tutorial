@@ -311,7 +311,7 @@ $$
 
 ## 代码与数据
 
-代码位于 [原始伪势模型.zip](https://raw.githubusercontent.com/JR-LBM-THU/JRLBM-tutorial/main/docs/source/等温单组分气液两相流（伪势）/files/Shan-Chen提出的伪势模型)。三个入口脚本依次为：
+代码位于 [原始伪势模型.zip](https://raw.githubusercontent.com/JR-LBM-THU/JRLBM-tutorial/main/docs/source/LBM模型速查/files/单松弛作用力模型.zip)。三个入口脚本依次为：
 
 ```matlab
 phase_separation
