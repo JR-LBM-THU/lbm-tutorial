@@ -35,6 +35,7 @@ description: 这里是乱七八糟但有趣的话
 LBM基础入门/1_LBM基础入门.md
 Chapman-Enskog展开/1_Chapman-Enskog展开.md
 LBM模型速查/1_LBM模型速查.md
+等温单组分气液两相流（伪势）/1_等温单组分气液两相流（伪势）.md
 我的文章/我的文章.md
 支持与捐赠/支持与捐赠.md
 ```
